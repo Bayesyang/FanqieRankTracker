@@ -1,13 +1,13 @@
 {
   "channel": "female",
-  "date": "2026-11-28",
-  "prev_date": "2026-11-27",
+  "date": "2026-11-29",
+  "prev_date": "2026-11-28",
   "types": [
     {
       "type": "all",
       "url": "api/lastest/all.json",
       "category_count": 18,
-      "book_count": 357
+      "book_count": 358
     },
     {
       "type": "古风世情",
@@ -37,7 +37,7 @@
     {
       "type": "种田",
       "url": "api/lastest/%E7%A7%8D%E7%94%B0.json",
-      "book_count": 19
+      "book_count": 20
     },
     {
       "type": "年代",
