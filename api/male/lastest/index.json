@@ -1,23 +1,23 @@
 {
   "channel": "male",
-  "date": "2026-11-30",
-  "prev_date": "2026-11-29",
+  "date": "2026-12-01",
+  "prev_date": "2026-11-30",
   "types": [
     {
       "type": "all",
       "url": "api/male/lastest/all.json",
       "category_count": 19,
-      "book_count": 377
+      "book_count": 373
     },
     {
       "type": "西方奇幻",
       "url": "api/male/lastest/%E8%A5%BF%E6%96%B9%E5%A5%87%E5%B9%BB.json",
-      "book_count": 20
+      "book_count": 19
     },
     {
       "type": "东方仙侠",
       "url": "api/male/lastest/%E4%B8%9C%E6%96%B9%E4%BB%99%E4%BE%A0.json",
-      "book_count": 19
+      "book_count": 20
     },
     {
       "type": "科幻末世",
@@ -37,7 +37,7 @@
     {
       "type": "都市高武",
       "url": "api/male/lastest/%E9%83%BD%E5%B8%82%E9%AB%98%E6%AD%A6.json",
-      "book_count": 20
+      "book_count": 19
     },
     {
       "type": "历史古代",
@@ -47,12 +47,12 @@
     {
       "type": "战神赘婿",
       "url": "api/male/lastest/%E6%88%98%E7%A5%9E%E8%B5%98%E5%A9%BF.json",
-      "book_count": 20
+      "book_count": 19
     },
     {
       "type": "都市种田",
       "url": "api/male/lastest/%E9%83%BD%E5%B8%82%E7%A7%8D%E7%94%B0.json",
-      "book_count": 20
+      "book_count": 19
     },
     {
       "type": "传统玄幻",
@@ -62,12 +62,12 @@
     {
       "type": "历史脑洞",
       "url": "api/male/lastest/%E5%8E%86%E5%8F%B2%E8%84%91%E6%B4%9E.json",
-      "book_count": 20
+      "book_count": 19
     },
     {
       "type": "悬疑脑洞",
       "url": "api/male/lastest/%E6%82%AC%E7%96%91%E8%84%91%E6%B4%9E.json",
-      "book_count": 20
+      "book_count": 19
     },
     {
       "type": "都市脑洞",
@@ -77,7 +77,7 @@
     {
       "type": "玄幻脑洞",
       "url": "api/male/lastest/%E7%8E%84%E5%B9%BB%E8%84%91%E6%B4%9E.json",
-      "book_count": 19
+      "book_count": 20
     },
     {
       "type": "悬疑灵异",
