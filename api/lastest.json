@@ -1,13 +1,13 @@
 {
   "channel": "female",
-  "date": "2026-12-02",
-  "prev_date": "2026-12-01",
+  "date": "2026-12-04",
+  "prev_date": "2026-12-02",
   "types": [
     {
       "type": "all",
       "url": "api/lastest/all.json",
       "category_count": 18,
-      "book_count": 357
+      "book_count": 352
     },
     {
       "type": "古风世情",
@@ -27,7 +27,7 @@
     {
       "type": "女频衍生",
       "url": "api/lastest/%E5%A5%B3%E9%A2%91%E8%A1%8D%E7%94%9F.json",
-      "book_count": 20
+      "book_count": 19
     },
     {
       "type": "玄幻言情",
@@ -52,7 +52,7 @@
     {
       "type": "宫斗宅斗",
       "url": "api/lastest/%E5%AE%AB%E6%96%97%E5%AE%85%E6%96%97.json",
-      "book_count": 19
+      "book_count": 20
     },
     {
       "type": "悬疑脑洞",
@@ -72,12 +72,12 @@
     {
       "type": "青春甜宠",
       "url": "api/lastest/%E9%9D%92%E6%98%A5%E7%94%9C%E5%AE%A0.json",
-      "book_count": 20
+      "book_count": 19
     },
     {
       "type": "星光璀璨",
       "url": "api/lastest/%E6%98%9F%E5%85%89%E7%92%80%E7%92%A8.json",
-      "book_count": 20
+      "book_count": 18
     },
     {
       "type": "女频悬疑",
@@ -87,12 +87,12 @@
     {
       "type": "职场婚恋",
       "url": "api/lastest/%E8%81%8C%E5%9C%BA%E5%A9%9A%E6%81%8B.json",
-      "book_count": 20
+      "book_count": 19
     },
     {
       "type": "豪门总裁",
       "url": "api/lastest/%E8%B1%AA%E9%97%A8%E6%80%BB%E8%A3%81.json",
-      "book_count": 20
+      "book_count": 19
     },
     {
       "type": "民国言情",
