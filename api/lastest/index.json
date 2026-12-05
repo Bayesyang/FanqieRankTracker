@@ -1,28 +1,28 @@
 {
   "channel": "female",
-  "date": "2026-12-04",
-  "prev_date": "2026-12-02",
+  "date": "2026-12-05",
+  "prev_date": "2026-12-04",
   "types": [
     {
       "type": "all",
       "url": "api/lastest/all.json",
       "category_count": 18,
-      "book_count": 352
+      "book_count": 348
     },
     {
       "type": "古风世情",
       "url": "api/lastest/%E5%8F%A4%E9%A3%8E%E4%B8%96%E6%83%85.json",
-      "book_count": 20
+      "book_count": 19
     },
     {
       "type": "科幻末世",
       "url": "api/lastest/%E7%A7%91%E5%B9%BB%E6%9C%AB%E4%B8%96.json",
-      "book_count": 20
+      "book_count": 19
     },
     {
       "type": "游戏体育",
       "url": "api/lastest/%E6%B8%B8%E6%88%8F%E4%BD%93%E8%82%B2.json",
-      "book_count": 20
+      "book_count": 19
     },
     {
       "type": "女频衍生",
@@ -37,7 +37,7 @@
     {
       "type": "种田",
       "url": "api/lastest/%E7%A7%8D%E7%94%B0.json",
-      "book_count": 20
+      "book_count": 18
     },
     {
       "type": "年代",
@@ -67,7 +67,7 @@
     {
       "type": "快穿",
       "url": "api/lastest/%E5%BF%AB%E7%A9%BF.json",
-      "book_count": 19
+      "book_count": 18
     },
     {
       "type": "青春甜宠",
@@ -77,12 +77,12 @@
     {
       "type": "星光璀璨",
       "url": "api/lastest/%E6%98%9F%E5%85%89%E7%92%80%E7%92%A8.json",
-      "book_count": 18
+      "book_count": 19
     },
     {
       "type": "女频悬疑",
       "url": "api/lastest/%E5%A5%B3%E9%A2%91%E6%82%AC%E7%96%91.json",
-      "book_count": 19
+      "book_count": 20
     },
     {
       "type": "职场婚恋",
