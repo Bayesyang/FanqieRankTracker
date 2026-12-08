@@ -1,13 +1,13 @@
 {
   "channel": "female",
-  "date": "2026-12-07",
-  "prev_date": "2026-12-06",
+  "date": "2026-12-08",
+  "prev_date": "2026-12-07",
   "types": [
     {
       "type": "all",
       "url": "api/lastest/all.json",
       "category_count": 18,
-      "book_count": 355
+      "book_count": 360
     },
     {
       "type": "古风世情",
@@ -37,7 +37,7 @@
     {
       "type": "种田",
       "url": "api/lastest/%E7%A7%8D%E7%94%B0.json",
-      "book_count": 19
+      "book_count": 20
     },
     {
       "type": "年代",
@@ -77,17 +77,17 @@
     {
       "type": "星光璀璨",
       "url": "api/lastest/%E6%98%9F%E5%85%89%E7%92%80%E7%92%A8.json",
-      "book_count": 18
+      "book_count": 20
     },
     {
       "type": "女频悬疑",
       "url": "api/lastest/%E5%A5%B3%E9%A2%91%E6%82%AC%E7%96%91.json",
-      "book_count": 19
+      "book_count": 20
     },
     {
       "type": "职场婚恋",
       "url": "api/lastest/%E8%81%8C%E5%9C%BA%E5%A9%9A%E6%81%8B.json",
-      "book_count": 19
+      "book_count": 20
     },
     {
       "type": "豪门总裁",
