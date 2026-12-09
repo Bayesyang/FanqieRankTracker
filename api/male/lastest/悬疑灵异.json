@@ -1,8 +1,8 @@
 {
   "channel": "male",
   "type": "悬疑灵异",
-  "date": "2026-12-08",
-  "prev_date": "2026-12-07",
+  "date": "2026-12-09",
+  "prev_date": "2026-12-08",
   "category": {
     "name": "悬疑灵异",
     "trend": {
@@ -12,79 +12,79 @@
       "dropped_books": [],
       "top_risers": [
         {
-          "title": "天黑别出门？我唯一道士怕什么！",
-          "change": "+5"
+          "title": "包青天",
+          "change": "+4"
         },
         {
-          "title": "野茅山之黄仙讨债",
+          "title": "国家风水有问题，女帝请我出山",
           "change": "+2"
         },
         {
-          "title": "我跟爷爷在山里镇邪",
-          "change": "+2"
+          "title": "不会破案的我手下全是刑侦高手",
+          "change": "+1"
         }
       ],
       "top_fallers": [
         {
-          "title": "三千大道我修邪术",
-          "change": "-2"
-        },
-        {
-          "title": "糯米天师的十日拔度",
-          "change": "-2"
-        },
-        {
           "title": "唐诡之马踏黄河，锏打九州",
           "change": "-2"
+        },
+        {
+          "title": "身为刑警，但师从汉尼拔",
+          "change": "-1"
+        },
+        {
+          "title": "东北出马：我身上住着一窝仙",
+          "change": "-1"
         }
       ],
       "reads_growth": [
         {
           "title": "不会破案的我手下全是刑侦高手",
-          "growth": "+8000"
+          "growth": "+1.0万"
         },
         {
           "title": "天黑别出门？我唯一道士怕什么！",
-          "growth": "+6000"
+          "growth": "+4000"
         },
         {
           "title": "包青天",
-          "growth": "+1468"
+          "growth": "+2000"
         }
       ],
-      "summary": "《天黑别出门？我唯一道士怕什么！》排名上升+5位；《不会破案的我手下全是刑侦高手》阅读量+8000。"
+      "summary": "《包青天》排名上升+4位；《不会破案的我手下全是刑侦高手》阅读量+1.0万。"
     },
     "books": [
       {
-        "title": "身为刑警，但师从汉尼拔",
-        "author": "朱二先生",
-        "reads": "8.5万",
-        "intro": "李太白回到九十年代初，成为东北大地上一名普通的警察。 　　身为刑警，李太白得到的却是绝世厨师系统。无论什么食材，只要李太白摸一下就能知道品种，年龄，产地，习性…… 　　就当李太白打算改行颠勺的时候，无意间接触到碎尸案的尸块，结果受害人的信息直接出现在脑子里。 　　难道这也算食材？汉尼拔也算厨师？ 　　从此之后，李太白犹如神助。无头碎尸案、抽骨案、雨夜屠夫案、尸块咸肉案纷纷告破。 　　对犯罪分子们掏心掏肺的李太白打算好好教教他们做人的道理！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9289afa457bd6acfaa644e6fd2972850~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329680&x-signature=h1SXoqUj42u9VW%2FMVZyqtDMfPH8%3D",
-        "url": "https://fanqienovel.com/page/7702441673871084569"
-      },
-      {
         "title": "不会破案的我手下全是刑侦高手",
         "author": "蚂蚁在跳舞",
-        "reads": "7.6万",
+        "reads": "8.6万",
         "intro": "演刑警演成影帝，真当刑警当场懵。 陈诺，刚靠一部刑侦剧拿下影帝，一睁眼穿越了——成了全市刑侦考核倒数第一的区县新任刑侦队长。 破案？不会。 跑路？正在考虑。 XC先来了：一眼鉴定队里谁有刑侦天赋。 于是，一匹匹千里马被陈诺这个伯乐发现。 破案率从倒数第一一路狂飙，全局都以为来了个深藏不露的神探队长。 陈诺：你们继续！我就看看！ 队员：陈队，有你在我们就放心了！ 陈诺喝了一口凉茶，压了压惊。 直到一桩惊天大案压下来，全队齐刷刷看向他：“队长，请指示。” 陈诺：……现在辞职还来得及吗？",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe1309b582c2c093cb63f2860f4d81d69~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329680&x-signature=CF7ug5sPKLEIB%2FIaKIZlJuwMo4k%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe1309b582c2c093cb63f2860f4d81d69~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416046&x-signature=zzO%2FA1YcDsZb0aluMMX6EUbg0i0%3D",
         "url": "https://fanqienovel.com/page/7706027746249427993"
+      },
+      {
+        "title": "身为刑警，但师从汉尼拔",
+        "author": "朱二先生",
+        "reads": "8.4万",
+        "intro": "李太白回到九十年代初，成为东北大地上一名普通的警察。 　　身为刑警，李太白得到的却是绝世厨师系统。无论什么食材，只要李太白摸一下就能知道品种，年龄，产地，习性…… 　　就当李太白打算改行颠勺的时候，无意间接触到碎尸案的尸块，结果受害人的信息直接出现在脑子里。 　　难道这也算食材？汉尼拔也算厨师？ 　　从此之后，李太白犹如神助。无头碎尸案、抽骨案、雨夜屠夫案、尸块咸肉案纷纷告破。 　　对犯罪分子们掏心掏肺的李太白打算好好教教他们做人的道理！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9289afa457bd6acfaa644e6fd2972850~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416046&x-signature=t%2BVWAZu4eUtboxDr8LQcsQkuj9o%3D",
+        "url": "https://fanqienovel.com/page/7702441673871084569"
       },
       {
         "title": "盗亦有道：吴老二的盗墓江湖",
         "author": "油腻的中年大叔",
-        "reads": "5.3万",
+        "reads": "5.2万",
         "intro": "（评分刚出，会涨的）（盗墓+江湖）（虚拟剧情，请勿模仿）（盗墓违法，请勿以身试法） 日子难熬，兜里空空。 走投无路之下，扛起洛阳铲钻进荒山古墓。 墓中邪祟、同行歹人、巡逻民兵，层层危机接踵而来。 世人都道墓穴藏富贵，可只有我清楚，这地下捞财，多半是拿命去赌。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o10ee42dd9a888f478d130f9ecddcc1c2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329680&x-signature=Bf6TRgBK6lLiuytA5%2BS%2F7M7WZU4%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o10ee42dd9a888f478d130f9ecddcc1c2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416046&x-signature=rwMHazdiv0dc7RVEb3%2F7Ia%2FRqYI%3D",
         "url": "https://fanqienovel.com/page/7666796209666788376"
       },
       {
         "title": "诡舍：带着总部来敲门",
         "author": "长衫客人",
-        "reads": "3.8万",
+        "reads": "3.6万",
         "intro": "诡舍凶名昭著，李阳代表总部强势介入。当他敲响那扇禁忌之门，人与诡的界限、规则与生存的博弈，瞬间引爆！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7413ef7b6728cec00de9b68505ba6784~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329680&x-signature=SPMzUtwQzAFVb6h9GJ4h0SNM0O0%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7413ef7b6728cec00de9b68505ba6784~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416046&x-signature=gUmdMtmYFPXSQmQu4HuUuAhw1EA%3D",
         "url": "https://fanqienovel.com/page/7527637738942647321"
       },
       {
@@ -92,111 +92,111 @@
         "author": "浙派蒸蛋",
         "reads": "3.2万",
         "intro": "这些不是杜撰的怪谈，是散落在民间、口口相传的亲历记录。有些规矩老辈人传下来，不是为了吓唬你，而是让你别逞能。有些事别不信，也别全信，敬畏自然，别拿自己的命去试，很多东西，你看不见不代表它不存在。听全国各地真实讲述的民俗与禁忌，足不出户、走南闯北。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o49c2ffd5b3691158f12e3c678f9b4bca~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329680&x-signature=on%2FIkp7lU55UeVuLducoatBJUhk%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o49c2ffd5b3691158f12e3c678f9b4bca~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416046&x-signature=3srylQ6m2ThiOzs734miuCRgmZQ%3D",
         "url": "https://fanqienovel.com/page/7696060812036688958"
       },
       {
         "title": "天黑别出门？我唯一道士怕什么！",
         "author": "后端工程师",
-        "reads": "2.4万",
+        "reads": "2.8万",
         "intro": "【灵异民俗+都市传说+鬼故事+悬疑恐怖+单女主】 阴风起，符火燃。 棺材响，指甲长。 什么？天黑有鬼？让我天黑千万别出门？ 可我是唯一道士，我怕什么？？ …… 夜幕降临，污秽出没。 藏身黑暗，嗜血杀人。 普通人躲在家中祈求平安。 少数觉醒特殊武器的人，被称为破邪者，成为了人类对抗污秽的最后防线。 直到林照夜的出现。 「污秽？僵尸罢了。」 「人初死之际，魂去而魄尚存，若含冤抱恨，咽气时一口怨气郁结喉间不得出，则魄滞尸中不散。」 「可行五阳镇尸之基础道术。」 「锁其魄，泄其尸气，可使其形骸与根源俱灭。」 深夜医院，凭空多出的第十三层病房。 荒郊墓地，怀中抱着早已死去孩子的女人。 老旧小区，电梯门外永远站着一个背对众人的红衣女人。 当破邪者们面对这些污秽束手无策时。 林照夜换上道袍，手持桃木剑，腰挂黄符。 破邪者见鬼贴身肉搏，他见鬼直接开坛做法！ 符纸还剩三张。 身后是全城熟睡的万家灯火，面前是整座城市睁开的鬼眼。 破邪者们握紧武器，艰难求生。 林照夜披上道袍，手持桃木剑。 “身后万家灯火，身前百鬼夜行。” “今我茅山林照夜，立咒于此夜。” “以此残躯，以此孤魂。” “镇尔等百鬼，至死方休！”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o363ae30d9794fb72aa141f81952575ec~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329680&x-signature=HR4INEkP6nPCDFS8UH9G%2BHBbTqQ%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o363ae30d9794fb72aa141f81952575ec~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416046&x-signature=leRq3yulqYN7Tm502xR7TeduizI%3D",
         "url": "https://fanqienovel.com/page/7706975653601496088"
+      },
+      {
+        "title": "国家风水有问题，女帝请我出山",
+        "author": "大茄子",
+        "reads": "2.2万",
+        "intro": "【玄学，禁忌，方士，术士，道士，奇人异士，巫师，斗法，阵法，紫微斗数，铁板神数，太乙神数，袖里乾坤，逆天改命】 奇门一派风水传人李御风，深得父亲和太爷爷真传，游历人间时，卷入国与国之间的风水斗法……",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o83471ba68839040467d6e7148babb8ae~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416046&x-signature=3EcG2pbkekoebIRe6BVREajczWs%3D",
+        "url": "https://fanqienovel.com/page/7688983609847335960"
       },
       {
         "title": "东北出马：我身上住着一窝仙",
         "author": "倚南听风",
-        "reads": "2.3万",
+        "reads": "2.2万",
         "intro": "【出马缝尸+走阴抬棺+盗墓收邪物+民俗灵异+捞阴门+仙家斗法】 我叫李国栋，东北三道沟子最年轻的出马仙。 六岁那年，一只白毛狐狸冲我点了三下头，奶奶说我身上带缘，是当出马仙的料。 我偏不信邪，进城搬砖躲了十年，谁年纪轻轻的愿意和神鬼打交道啊，以后还娶不娶媳妇了？ 老子坚决不做这个出马人！ 结果我妈一场怪病把我逼回了村。 村里的张半仙撂下句话：你不出马，你娘好不了。 得，我认了，谁让我是大孝子呢？ 立堂口那天，胡天霸老爷子亲自上身，一千八百年的道行，张嘴就是：“你只管行善积德，打仗的事归我。” 我听完大喜，以为从此就是给人看看事、破破灾，还能赚钱，这小日子岂不是过得美滋滋。 直到村东头赵春花找上门。 这女人身上居然挂着个男人的魂......",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oade9696d84a4e489dc32c72d03ba2fa8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329680&x-signature=p33A0aGHWJXx3pT5B%2FqXNEebXAU%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oade9696d84a4e489dc32c72d03ba2fa8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416046&x-signature=HeLzs3X5ICliyC6h0rTl2KcoZPc%3D",
         "url": "https://fanqienovel.com/page/7645635081771420696"
       },
       {
         "title": "鲁西南一个盗墓野路子的自传",
         "author": "俺叫木比白",
-        "reads": "2.3万",
+        "reads": "2万",
         "intro": "【盗墓违法，切勿以身试法】【真实盗墓＋江湖故事＋悬疑灵异＋探险＋成长】一个山东人，机缘巧合下误入盗墓一行，爱恨情仇，江湖厮杀，多次经历生死劫难，看主角如何化险为夷，面对金钱诱惑，如何坚守本心，又是如何被贪婪一步步吞噬。一念之间，一步入天堂，一步入地狱。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1c0db6d9e2b9978ee183a0b7eb12038b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329680&x-signature=qUarwTFGO%2BJW8AVabzd%2FawCuSuI%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1c0db6d9e2b9978ee183a0b7eb12038b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416046&x-signature=k2rqLRt8Lmdre1hU85sEzfgZjsk%3D",
         "url": "https://fanqienovel.com/page/7691932815398554648"
-      },
-      {
-        "title": "国家风水有问题，女帝请我出山",
-        "author": "大茄子",
-        "reads": "2.1万",
-        "intro": "【玄学，禁忌，方士，术士，道士，奇人异士，巫师，斗法，阵法，紫微斗数，铁板神数，太乙神数，袖里乾坤，逆天改命】 奇门一派风水传人李御风，深得父亲和太爷爷真传，游历人间时，卷入国与国之间的风水斗法……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o83471ba68839040467d6e7148babb8ae~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329680&x-signature=IgQjmLBunN6hp4%2BWVDF6N66fL6w%3D",
-        "url": "https://fanqienovel.com/page/7688983609847335960"
-      },
-      {
-        "title": "三千大道我修邪术",
-        "author": "迎风尿一鞋",
-        "reads": "1.9万",
-        "intro": "《神仙传》：徐甲者，自幼为老子李耳佣工，追随李耳多年，至老子出关时，共计欠徐甲佣资七百二十万钱。 【半无敌文、灵异架空、无女主、群像】 …… 走遍九州大地，祭炼万魂幡。 放火烧山，杀人全家，功德无量！ 梦到哪段写哪段！ …… 涉及道门五术知识体系，部分正统道教、民间法教、西南巫教内容，地方民俗文化传说。 ... 以文载道，术可通灵。弘法利生，天下大吉！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o43eb665cac3c8ce7b41c08f837320e15~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329680&x-signature=dMjJq%2FNCzZ93pq4r2qJ7hW7wB3Y%3D",
-        "url": "https://fanqienovel.com/page/7696607568428289049"
       },
       {
         "title": "小警大用之市局风云1",
         "author": "顺手牵虎",
         "reads": "1.8万",
         "intro": "这本书紧接《悬案大用2》，本书以悬案开局，接着主角进入到地方任职，成为真正一方治安大员，在地方工作上，主角将会遭遇重重压力，和各种不同案件的发生。主角将会凭借自己的团队以及自己的智慧，将一地安宁交给老百姓。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oef136197dd2cf2f2e09f8603f00e1bfd~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329681&x-signature=5byvQyii7kzm%2FXBo4sWfCB2IkfM%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oef136197dd2cf2f2e09f8603f00e1bfd~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416046&x-signature=P5BSO4Pp0en8o%2FE%2BYw0AEk1rjPE%3D",
         "url": "https://fanqienovel.com/page/7704696729995578392"
+      },
+      {
+        "title": "三千大道我修邪术",
+        "author": "迎风尿一鞋",
+        "reads": "1.4万",
+        "intro": "《神仙传》：徐甲者，自幼为老子李耳佣工，追随李耳多年，至老子出关时，共计欠徐甲佣资七百二十万钱。 【半无敌文、灵异架空、无女主、群像】 …… 涉及道门五术知识体系，部分正统道教、民间法教、西南巫教内容，地方民俗文化传说。 ... 以文载道，术可通灵。弘法利生，天下大吉！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o43eb665cac3c8ce7b41c08f837320e15~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416047&x-signature=zgH8SDR8kVuG7GeNUmIDB7qWDgk%3D",
+        "url": "https://fanqienovel.com/page/7696607568428289049"
       },
       {
         "title": "野茅山之黄仙讨债",
         "author": "黑马写手",
-        "reads": "1.6万",
+        "reads": "1.5万",
         "intro": "【恐怖，悬疑，灵异，年代！】 十八岁那年，爷爷为保住我的性命，竟刨开一座老坟将我给活埋！ 黄仙，杀戮！约定，诅咒！ 生父生前犯下的一起杀戮，导致全家被黄仙报复，还未足月的我更是就此背上诅咒，被黄仙给追杀……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe064e1ecc25ec7ae273b6b606342a9f5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329681&x-signature=qSHYz%2F4lNLsRQZ5J3L7dAEq6v8g%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe064e1ecc25ec7ae273b6b606342a9f5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416047&x-signature=4W6cooWU%2FuT6pSz%2Bwup4OtL71T8%3D",
         "url": "https://fanqienovel.com/page/7693759878585650200"
+      },
+      {
+        "title": "包青天",
+        "author": "古金明",
+        "reads": "1.3万",
+        "intro": "包拯自天长知县起，掌开封、断奇案。不惧豪门权贵，明察蛛丝马迹，凭一腔铁面丹心，一路升迁，终至枢密副使，护大宋世道公道。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oaa0a5754b198948d3f23d2fdc12aa4d7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416047&x-signature=1D0Xg3ivcwAY4MH2VAQ7oyeFlJQ%3D",
+        "url": "https://fanqienovel.com/page/7707970223730592792"
       },
       {
         "title": "我跟爷爷在山里镇邪",
         "author": "阿欢喜欢吃螺蛳粉",
-        "reads": "1.4万",
+        "reads": "1.2万",
         "intro": "我叫陈九，打小就是个孤儿，被山里的老道爷爷捡回去养大。 从记事起，爷爷就教我画符、辨信、镇煞。他反复叮嘱我，不到要命的时候，别随便掺和别人的阴事。 这天胖子找到我，说村西老李家被脏东西缠了半个月。一家子干瘦脱相，找神婆烧香画符都不管用。 我踹着镇邪符摸过去，才发现人家床底下压着具埋的婴煞，正天天抽人阳气养煞。 等我把这玩意收干净才知道，这山里的地脉，才算开头。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7d0888910924dd67a6b4d2de3137a093~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329681&x-signature=BUnuWA%2FGb9zTwaMNO3ZNAbkLVQ8%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7d0888910924dd67a6b4d2de3137a093~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416047&x-signature=KoSPDuGFYRpTKQDzJYEOHVc9PQM%3D",
         "url": "https://fanqienovel.com/page/7695961282058390553"
       },
       {
         "title": "糯米天师的十日拔度",
         "author": "瑕迷",
-        "reads": "1.3万",
+        "reads": "1.2万",
         "intro": "\"我只是想活下去\" 贫困青年苏承意外卷入z公司的'永生'实验，在和睦小镇挣扎求生。 濒死之刻，天师到来。 \"零号，离她远点，听到没有\"",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o41a2ef8cf9c052dfc91d00dc7eb5e56b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329681&x-signature=i4CdxVHBW0N7RsoDlbZcsJQAxXg%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o41a2ef8cf9c052dfc91d00dc7eb5e56b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416047&x-signature=sWw9CgCbI5r96npCxGf9GWEGoPs%3D",
         "url": "https://fanqienovel.com/page/7693839211857726489"
-      },
-      {
-        "title": "唐诡之马踏黄河，锏打九州",
-        "author": "清和鸠鸣",
-        "reads": "1.3万",
-        "intro": "新作品出炉，欢迎大家前往番茄小说阅读我的作品，希望大家能够喜欢，你们的关注是我写作的动力，我会努力讲好每个故事！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o683eba0a0f471cb42f7fc191dfc32d57~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329681&x-signature=BIRkbeLdtvS02NkEJuJT1pQvDfQ%3D",
-        "url": "https://fanqienovel.com/page/7641427270824905753"
       },
       {
         "title": "偷香2尸降",
         "author": "思若兰",
-        "reads": "1.1万",
+        "reads": "1万",
         "intro": "[传统恐怖悬疑] 医科大学毕业的林羽，分配偏远乡镇工作。 在这里，他遇到了邪恶的双头婴，医院血腥杀人事件，隔壁红衣女子的艳缠。 本以为这些不过是村里的脏事，直到真相被揭开，林羽才意识到，所有的一切都是被命运安排好的。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0f619df6223a7e1cf27b625e005f4a77~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329681&x-signature=FB%2B8TYTkSLMo%2Fqm6i7mnn1mLoWM%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0f619df6223a7e1cf27b625e005f4a77~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416047&x-signature=F9SMwkew3WjBshYQTFLZlU1XdG4%3D",
         "url": "https://fanqienovel.com/page/7691328958230432830"
       },
       {
-        "title": "包青天",
-        "author": "古金明",
+        "title": "唐诡之马踏黄河，锏打九州",
+        "author": "清和鸠鸣",
         "reads": "1.1万",
-        "intro": "包拯自天长知县起，掌开封、断奇案。不惧豪门权贵，明察蛛丝马迹，凭一腔铁面丹心，一路升迁，终至枢密副使，护大宋世道公道。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oaa0a5754b198948d3f23d2fdc12aa4d7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329681&x-signature=6XGCDQh%2FnvPt4RMDdNMKLk%2BGJpQ%3D",
-        "url": "https://fanqienovel.com/page/7707970223730592792"
+        "intro": "新作品出炉，欢迎大家前往番茄小说阅读我的作品，希望大家能够喜欢，你们的关注是我写作的动力，我会努力讲好每个故事！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o683eba0a0f471cb42f7fc191dfc32d57~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416047&x-signature=1Pq40P%2B1yonG1%2B2aNT8Fc6lFc6g%3D",
+        "url": "https://fanqienovel.com/page/7641427270824905753"
       },
       {
         "title": "我把前女友妈妈炼成了僵尸",
         "author": "最后一个湘西赶尸人",
         "reads": "1万",
         "intro": "一个从湘西走出来的少年，为了500万炼出一具僵尸，从此一发不可收拾！ 美艳女尸、子母双煞、灵尸夜行，炼尸成道...... 这是另一个不为人知的神秘世界！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6fc805ed5bfa6df93ceb6d2d1151b2ff~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329681&x-signature=yF9eDDmCiKxgRemISuTwVMDBQqc%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6fc805ed5bfa6df93ceb6d2d1151b2ff~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416047&x-signature=8Rmvy15DPHsyGPZmsIZHCWXXdK0%3D",
         "url": "https://fanqienovel.com/page/7707600747780656152"
       },
       {
@@ -204,15 +204,15 @@
         "author": "蜗牛睡眠",
         "reads": "1万",
         "intro": "【破案＋立功＋仕途晋升＋热血爽文】 林安报道的第一天，女友和富二代跑了。 他不急不恼，转身抓获A级通缉犯，一战成名！ 别人不敢碰的案子，他来查！ 别人不敢抓的人，他来抓！ 面对记者采访，他无奈摊手： “我真没想升那么快，只是破的案子多了点，抓的罪犯狠了点，立的功劳大了点。” “非要提拔我，我能怎么办？” 警校第一，破案第一，立功第一！ 我升得快点，怎么了？",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1725f57a02ed27d0fb540db954498c6c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329681&x-signature=Q7mwDal4aRq0P8FYqavNAzEYNXc%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1725f57a02ed27d0fb540db954498c6c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416047&x-signature=bySAbeFptwa6A8Q%2BG4IyAeRJSss%3D",
         "url": "https://fanqienovel.com/page/7677615702378810393"
       },
       {
         "title": "被女鬼附身后，我怎么愈发清秀",
         "author": "真帅真菌",
-        "reads": "9839",
+        "reads": "1万",
         "intro": "【变身（渐变）】【变百】【无系统】【社恐】【纯手搓】 在一次意外的“搭讪”后，苏禾被女鬼附身，她想要和自己融为一体。 由于自身的特殊性，女鬼的融合速度缓慢，但每一次使用能力都会被侵蚀得更深。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6f07c2277ce374ba070a99ec7aa26c13~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329681&x-signature=PV0Qcz4gFW%2F8uyyj9YO290QRyj0%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6f07c2277ce374ba070a99ec7aa26c13~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416047&x-signature=vmatydWjO5hUdM5BvRmWO3JJDIU%3D",
         "url": "https://fanqienovel.com/page/7646345629450374168"
       }
     ]
@@ -227,79 +227,79 @@
         "dropped_books": [],
         "top_risers": [
           {
-            "title": "天黑别出门？我唯一道士怕什么！",
-            "change": "+5"
+            "title": "包青天",
+            "change": "+4"
           },
           {
-            "title": "野茅山之黄仙讨债",
+            "title": "国家风水有问题，女帝请我出山",
             "change": "+2"
           },
           {
-            "title": "我跟爷爷在山里镇邪",
-            "change": "+2"
+            "title": "不会破案的我手下全是刑侦高手",
+            "change": "+1"
           }
         ],
         "top_fallers": [
           {
-            "title": "三千大道我修邪术",
-            "change": "-2"
-          },
-          {
-            "title": "糯米天师的十日拔度",
-            "change": "-2"
-          },
-          {
             "title": "唐诡之马踏黄河，锏打九州",
             "change": "-2"
+          },
+          {
+            "title": "身为刑警，但师从汉尼拔",
+            "change": "-1"
+          },
+          {
+            "title": "东北出马：我身上住着一窝仙",
+            "change": "-1"
           }
         ],
         "reads_growth": [
           {
             "title": "不会破案的我手下全是刑侦高手",
-            "growth": "+8000"
+            "growth": "+1.0万"
           },
           {
             "title": "天黑别出门？我唯一道士怕什么！",
-            "growth": "+6000"
+            "growth": "+4000"
           },
           {
             "title": "包青天",
-            "growth": "+1468"
+            "growth": "+2000"
           }
         ],
-        "summary": "《天黑别出门？我唯一道士怕什么！》排名上升+5位；《不会破案的我手下全是刑侦高手》阅读量+8000。"
+        "summary": "《包青天》排名上升+4位；《不会破案的我手下全是刑侦高手》阅读量+1.0万。"
       },
       "books": [
         {
-          "title": "身为刑警，但师从汉尼拔",
-          "author": "朱二先生",
-          "reads": "8.5万",
-          "intro": "李太白回到九十年代初，成为东北大地上一名普通的警察。 　　身为刑警，李太白得到的却是绝世厨师系统。无论什么食材，只要李太白摸一下就能知道品种，年龄，产地，习性…… 　　就当李太白打算改行颠勺的时候，无意间接触到碎尸案的尸块，结果受害人的信息直接出现在脑子里。 　　难道这也算食材？汉尼拔也算厨师？ 　　从此之后，李太白犹如神助。无头碎尸案、抽骨案、雨夜屠夫案、尸块咸肉案纷纷告破。 　　对犯罪分子们掏心掏肺的李太白打算好好教教他们做人的道理！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9289afa457bd6acfaa644e6fd2972850~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329680&x-signature=h1SXoqUj42u9VW%2FMVZyqtDMfPH8%3D",
-          "url": "https://fanqienovel.com/page/7702441673871084569"
-        },
-        {
           "title": "不会破案的我手下全是刑侦高手",
           "author": "蚂蚁在跳舞",
-          "reads": "7.6万",
+          "reads": "8.6万",
           "intro": "演刑警演成影帝，真当刑警当场懵。 陈诺，刚靠一部刑侦剧拿下影帝，一睁眼穿越了——成了全市刑侦考核倒数第一的区县新任刑侦队长。 破案？不会。 跑路？正在考虑。 XC先来了：一眼鉴定队里谁有刑侦天赋。 于是，一匹匹千里马被陈诺这个伯乐发现。 破案率从倒数第一一路狂飙，全局都以为来了个深藏不露的神探队长。 陈诺：你们继续！我就看看！ 队员：陈队，有你在我们就放心了！ 陈诺喝了一口凉茶，压了压惊。 直到一桩惊天大案压下来，全队齐刷刷看向他：“队长，请指示。” 陈诺：……现在辞职还来得及吗？",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe1309b582c2c093cb63f2860f4d81d69~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329680&x-signature=CF7ug5sPKLEIB%2FIaKIZlJuwMo4k%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe1309b582c2c093cb63f2860f4d81d69~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416046&x-signature=zzO%2FA1YcDsZb0aluMMX6EUbg0i0%3D",
           "url": "https://fanqienovel.com/page/7706027746249427993"
+        },
+        {
+          "title": "身为刑警，但师从汉尼拔",
+          "author": "朱二先生",
+          "reads": "8.4万",
+          "intro": "李太白回到九十年代初，成为东北大地上一名普通的警察。 　　身为刑警，李太白得到的却是绝世厨师系统。无论什么食材，只要李太白摸一下就能知道品种，年龄，产地，习性…… 　　就当李太白打算改行颠勺的时候，无意间接触到碎尸案的尸块，结果受害人的信息直接出现在脑子里。 　　难道这也算食材？汉尼拔也算厨师？ 　　从此之后，李太白犹如神助。无头碎尸案、抽骨案、雨夜屠夫案、尸块咸肉案纷纷告破。 　　对犯罪分子们掏心掏肺的李太白打算好好教教他们做人的道理！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9289afa457bd6acfaa644e6fd2972850~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416046&x-signature=t%2BVWAZu4eUtboxDr8LQcsQkuj9o%3D",
+          "url": "https://fanqienovel.com/page/7702441673871084569"
         },
         {
           "title": "盗亦有道：吴老二的盗墓江湖",
           "author": "油腻的中年大叔",
-          "reads": "5.3万",
+          "reads": "5.2万",
           "intro": "（评分刚出，会涨的）（盗墓+江湖）（虚拟剧情，请勿模仿）（盗墓违法，请勿以身试法） 日子难熬，兜里空空。 走投无路之下，扛起洛阳铲钻进荒山古墓。 墓中邪祟、同行歹人、巡逻民兵，层层危机接踵而来。 世人都道墓穴藏富贵，可只有我清楚，这地下捞财，多半是拿命去赌。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o10ee42dd9a888f478d130f9ecddcc1c2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329680&x-signature=Bf6TRgBK6lLiuytA5%2BS%2F7M7WZU4%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o10ee42dd9a888f478d130f9ecddcc1c2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416046&x-signature=rwMHazdiv0dc7RVEb3%2F7Ia%2FRqYI%3D",
           "url": "https://fanqienovel.com/page/7666796209666788376"
         },
         {
           "title": "诡舍：带着总部来敲门",
           "author": "长衫客人",
-          "reads": "3.8万",
+          "reads": "3.6万",
           "intro": "诡舍凶名昭著，李阳代表总部强势介入。当他敲响那扇禁忌之门，人与诡的界限、规则与生存的博弈，瞬间引爆！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7413ef7b6728cec00de9b68505ba6784~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329680&x-signature=SPMzUtwQzAFVb6h9GJ4h0SNM0O0%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7413ef7b6728cec00de9b68505ba6784~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416046&x-signature=gUmdMtmYFPXSQmQu4HuUuAhw1EA%3D",
           "url": "https://fanqienovel.com/page/7527637738942647321"
         },
         {
@@ -307,111 +307,111 @@
           "author": "浙派蒸蛋",
           "reads": "3.2万",
           "intro": "这些不是杜撰的怪谈，是散落在民间、口口相传的亲历记录。有些规矩老辈人传下来，不是为了吓唬你，而是让你别逞能。有些事别不信，也别全信，敬畏自然，别拿自己的命去试，很多东西，你看不见不代表它不存在。听全国各地真实讲述的民俗与禁忌，足不出户、走南闯北。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o49c2ffd5b3691158f12e3c678f9b4bca~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329680&x-signature=on%2FIkp7lU55UeVuLducoatBJUhk%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o49c2ffd5b3691158f12e3c678f9b4bca~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416046&x-signature=3srylQ6m2ThiOzs734miuCRgmZQ%3D",
           "url": "https://fanqienovel.com/page/7696060812036688958"
         },
         {
           "title": "天黑别出门？我唯一道士怕什么！",
           "author": "后端工程师",
-          "reads": "2.4万",
+          "reads": "2.8万",
           "intro": "【灵异民俗+都市传说+鬼故事+悬疑恐怖+单女主】 阴风起，符火燃。 棺材响，指甲长。 什么？天黑有鬼？让我天黑千万别出门？ 可我是唯一道士，我怕什么？？ …… 夜幕降临，污秽出没。 藏身黑暗，嗜血杀人。 普通人躲在家中祈求平安。 少数觉醒特殊武器的人，被称为破邪者，成为了人类对抗污秽的最后防线。 直到林照夜的出现。 「污秽？僵尸罢了。」 「人初死之际，魂去而魄尚存，若含冤抱恨，咽气时一口怨气郁结喉间不得出，则魄滞尸中不散。」 「可行五阳镇尸之基础道术。」 「锁其魄，泄其尸气，可使其形骸与根源俱灭。」 深夜医院，凭空多出的第十三层病房。 荒郊墓地，怀中抱着早已死去孩子的女人。 老旧小区，电梯门外永远站着一个背对众人的红衣女人。 当破邪者们面对这些污秽束手无策时。 林照夜换上道袍，手持桃木剑，腰挂黄符。 破邪者见鬼贴身肉搏，他见鬼直接开坛做法！ 符纸还剩三张。 身后是全城熟睡的万家灯火，面前是整座城市睁开的鬼眼。 破邪者们握紧武器，艰难求生。 林照夜披上道袍，手持桃木剑。 “身后万家灯火，身前百鬼夜行。” “今我茅山林照夜，立咒于此夜。” “以此残躯，以此孤魂。” “镇尔等百鬼，至死方休！”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o363ae30d9794fb72aa141f81952575ec~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329680&x-signature=HR4INEkP6nPCDFS8UH9G%2BHBbTqQ%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o363ae30d9794fb72aa141f81952575ec~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416046&x-signature=leRq3yulqYN7Tm502xR7TeduizI%3D",
           "url": "https://fanqienovel.com/page/7706975653601496088"
+        },
+        {
+          "title": "国家风水有问题，女帝请我出山",
+          "author": "大茄子",
+          "reads": "2.2万",
+          "intro": "【玄学，禁忌，方士，术士，道士，奇人异士，巫师，斗法，阵法，紫微斗数，铁板神数，太乙神数，袖里乾坤，逆天改命】 奇门一派风水传人李御风，深得父亲和太爷爷真传，游历人间时，卷入国与国之间的风水斗法……",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o83471ba68839040467d6e7148babb8ae~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416046&x-signature=3EcG2pbkekoebIRe6BVREajczWs%3D",
+          "url": "https://fanqienovel.com/page/7688983609847335960"
         },
         {
           "title": "东北出马：我身上住着一窝仙",
           "author": "倚南听风",
-          "reads": "2.3万",
+          "reads": "2.2万",
           "intro": "【出马缝尸+走阴抬棺+盗墓收邪物+民俗灵异+捞阴门+仙家斗法】 我叫李国栋，东北三道沟子最年轻的出马仙。 六岁那年，一只白毛狐狸冲我点了三下头，奶奶说我身上带缘，是当出马仙的料。 我偏不信邪，进城搬砖躲了十年，谁年纪轻轻的愿意和神鬼打交道啊，以后还娶不娶媳妇了？ 老子坚决不做这个出马人！ 结果我妈一场怪病把我逼回了村。 村里的张半仙撂下句话：你不出马，你娘好不了。 得，我认了，谁让我是大孝子呢？ 立堂口那天，胡天霸老爷子亲自上身，一千八百年的道行，张嘴就是：“你只管行善积德，打仗的事归我。” 我听完大喜，以为从此就是给人看看事、破破灾，还能赚钱，这小日子岂不是过得美滋滋。 直到村东头赵春花找上门。 这女人身上居然挂着个男人的魂......",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oade9696d84a4e489dc32c72d03ba2fa8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329680&x-signature=p33A0aGHWJXx3pT5B%2FqXNEebXAU%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oade9696d84a4e489dc32c72d03ba2fa8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416046&x-signature=HeLzs3X5ICliyC6h0rTl2KcoZPc%3D",
           "url": "https://fanqienovel.com/page/7645635081771420696"
         },
         {
           "title": "鲁西南一个盗墓野路子的自传",
           "author": "俺叫木比白",
-          "reads": "2.3万",
+          "reads": "2万",
           "intro": "【盗墓违法，切勿以身试法】【真实盗墓＋江湖故事＋悬疑灵异＋探险＋成长】一个山东人，机缘巧合下误入盗墓一行，爱恨情仇，江湖厮杀，多次经历生死劫难，看主角如何化险为夷，面对金钱诱惑，如何坚守本心，又是如何被贪婪一步步吞噬。一念之间，一步入天堂，一步入地狱。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1c0db6d9e2b9978ee183a0b7eb12038b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329680&x-signature=qUarwTFGO%2BJW8AVabzd%2FawCuSuI%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1c0db6d9e2b9978ee183a0b7eb12038b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416046&x-signature=k2rqLRt8Lmdre1hU85sEzfgZjsk%3D",
           "url": "https://fanqienovel.com/page/7691932815398554648"
-        },
-        {
-          "title": "国家风水有问题，女帝请我出山",
-          "author": "大茄子",
-          "reads": "2.1万",
-          "intro": "【玄学，禁忌，方士，术士，道士，奇人异士，巫师，斗法，阵法，紫微斗数，铁板神数，太乙神数，袖里乾坤，逆天改命】 奇门一派风水传人李御风，深得父亲和太爷爷真传，游历人间时，卷入国与国之间的风水斗法……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o83471ba68839040467d6e7148babb8ae~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329680&x-signature=IgQjmLBunN6hp4%2BWVDF6N66fL6w%3D",
-          "url": "https://fanqienovel.com/page/7688983609847335960"
-        },
-        {
-          "title": "三千大道我修邪术",
-          "author": "迎风尿一鞋",
-          "reads": "1.9万",
-          "intro": "《神仙传》：徐甲者，自幼为老子李耳佣工，追随李耳多年，至老子出关时，共计欠徐甲佣资七百二十万钱。 【半无敌文、灵异架空、无女主、群像】 …… 走遍九州大地，祭炼万魂幡。 放火烧山，杀人全家，功德无量！ 梦到哪段写哪段！ …… 涉及道门五术知识体系，部分正统道教、民间法教、西南巫教内容，地方民俗文化传说。 ... 以文载道，术可通灵。弘法利生，天下大吉！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o43eb665cac3c8ce7b41c08f837320e15~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329680&x-signature=dMjJq%2FNCzZ93pq4r2qJ7hW7wB3Y%3D",
-          "url": "https://fanqienovel.com/page/7696607568428289049"
         },
         {
           "title": "小警大用之市局风云1",
           "author": "顺手牵虎",
           "reads": "1.8万",
           "intro": "这本书紧接《悬案大用2》，本书以悬案开局，接着主角进入到地方任职，成为真正一方治安大员，在地方工作上，主角将会遭遇重重压力，和各种不同案件的发生。主角将会凭借自己的团队以及自己的智慧，将一地安宁交给老百姓。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oef136197dd2cf2f2e09f8603f00e1bfd~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329681&x-signature=5byvQyii7kzm%2FXBo4sWfCB2IkfM%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oef136197dd2cf2f2e09f8603f00e1bfd~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416046&x-signature=P5BSO4Pp0en8o%2FE%2BYw0AEk1rjPE%3D",
           "url": "https://fanqienovel.com/page/7704696729995578392"
+        },
+        {
+          "title": "三千大道我修邪术",
+          "author": "迎风尿一鞋",
+          "reads": "1.4万",
+          "intro": "《神仙传》：徐甲者，自幼为老子李耳佣工，追随李耳多年，至老子出关时，共计欠徐甲佣资七百二十万钱。 【半无敌文、灵异架空、无女主、群像】 …… 涉及道门五术知识体系，部分正统道教、民间法教、西南巫教内容，地方民俗文化传说。 ... 以文载道，术可通灵。弘法利生，天下大吉！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o43eb665cac3c8ce7b41c08f837320e15~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416047&x-signature=zgH8SDR8kVuG7GeNUmIDB7qWDgk%3D",
+          "url": "https://fanqienovel.com/page/7696607568428289049"
         },
         {
           "title": "野茅山之黄仙讨债",
           "author": "黑马写手",
-          "reads": "1.6万",
+          "reads": "1.5万",
           "intro": "【恐怖，悬疑，灵异，年代！】 十八岁那年，爷爷为保住我的性命，竟刨开一座老坟将我给活埋！ 黄仙，杀戮！约定，诅咒！ 生父生前犯下的一起杀戮，导致全家被黄仙报复，还未足月的我更是就此背上诅咒，被黄仙给追杀……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe064e1ecc25ec7ae273b6b606342a9f5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329681&x-signature=qSHYz%2F4lNLsRQZ5J3L7dAEq6v8g%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe064e1ecc25ec7ae273b6b606342a9f5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416047&x-signature=4W6cooWU%2FuT6pSz%2Bwup4OtL71T8%3D",
           "url": "https://fanqienovel.com/page/7693759878585650200"
+        },
+        {
+          "title": "包青天",
+          "author": "古金明",
+          "reads": "1.3万",
+          "intro": "包拯自天长知县起，掌开封、断奇案。不惧豪门权贵，明察蛛丝马迹，凭一腔铁面丹心，一路升迁，终至枢密副使，护大宋世道公道。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oaa0a5754b198948d3f23d2fdc12aa4d7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416047&x-signature=1D0Xg3ivcwAY4MH2VAQ7oyeFlJQ%3D",
+          "url": "https://fanqienovel.com/page/7707970223730592792"
         },
         {
           "title": "我跟爷爷在山里镇邪",
           "author": "阿欢喜欢吃螺蛳粉",
-          "reads": "1.4万",
+          "reads": "1.2万",
           "intro": "我叫陈九，打小就是个孤儿，被山里的老道爷爷捡回去养大。 从记事起，爷爷就教我画符、辨信、镇煞。他反复叮嘱我，不到要命的时候，别随便掺和别人的阴事。 这天胖子找到我，说村西老李家被脏东西缠了半个月。一家子干瘦脱相，找神婆烧香画符都不管用。 我踹着镇邪符摸过去，才发现人家床底下压着具埋的婴煞，正天天抽人阳气养煞。 等我把这玩意收干净才知道，这山里的地脉，才算开头。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7d0888910924dd67a6b4d2de3137a093~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329681&x-signature=BUnuWA%2FGb9zTwaMNO3ZNAbkLVQ8%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7d0888910924dd67a6b4d2de3137a093~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416047&x-signature=KoSPDuGFYRpTKQDzJYEOHVc9PQM%3D",
           "url": "https://fanqienovel.com/page/7695961282058390553"
         },
         {
           "title": "糯米天师的十日拔度",
           "author": "瑕迷",
-          "reads": "1.3万",
+          "reads": "1.2万",
           "intro": "\"我只是想活下去\" 贫困青年苏承意外卷入z公司的'永生'实验，在和睦小镇挣扎求生。 濒死之刻，天师到来。 \"零号，离她远点，听到没有\"",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o41a2ef8cf9c052dfc91d00dc7eb5e56b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329681&x-signature=i4CdxVHBW0N7RsoDlbZcsJQAxXg%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o41a2ef8cf9c052dfc91d00dc7eb5e56b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416047&x-signature=sWw9CgCbI5r96npCxGf9GWEGoPs%3D",
           "url": "https://fanqienovel.com/page/7693839211857726489"
-        },
-        {
-          "title": "唐诡之马踏黄河，锏打九州",
-          "author": "清和鸠鸣",
-          "reads": "1.3万",
-          "intro": "新作品出炉，欢迎大家前往番茄小说阅读我的作品，希望大家能够喜欢，你们的关注是我写作的动力，我会努力讲好每个故事！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o683eba0a0f471cb42f7fc191dfc32d57~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329681&x-signature=BIRkbeLdtvS02NkEJuJT1pQvDfQ%3D",
-          "url": "https://fanqienovel.com/page/7641427270824905753"
         },
         {
           "title": "偷香2尸降",
           "author": "思若兰",
-          "reads": "1.1万",
+          "reads": "1万",
           "intro": "[传统恐怖悬疑] 医科大学毕业的林羽，分配偏远乡镇工作。 在这里，他遇到了邪恶的双头婴，医院血腥杀人事件，隔壁红衣女子的艳缠。 本以为这些不过是村里的脏事，直到真相被揭开，林羽才意识到，所有的一切都是被命运安排好的。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0f619df6223a7e1cf27b625e005f4a77~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329681&x-signature=FB%2B8TYTkSLMo%2Fqm6i7mnn1mLoWM%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0f619df6223a7e1cf27b625e005f4a77~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416047&x-signature=F9SMwkew3WjBshYQTFLZlU1XdG4%3D",
           "url": "https://fanqienovel.com/page/7691328958230432830"
         },
         {
-          "title": "包青天",
-          "author": "古金明",
+          "title": "唐诡之马踏黄河，锏打九州",
+          "author": "清和鸠鸣",
           "reads": "1.1万",
-          "intro": "包拯自天长知县起，掌开封、断奇案。不惧豪门权贵，明察蛛丝马迹，凭一腔铁面丹心，一路升迁，终至枢密副使，护大宋世道公道。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oaa0a5754b198948d3f23d2fdc12aa4d7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329681&x-signature=6XGCDQh%2FnvPt4RMDdNMKLk%2BGJpQ%3D",
-          "url": "https://fanqienovel.com/page/7707970223730592792"
+          "intro": "新作品出炉，欢迎大家前往番茄小说阅读我的作品，希望大家能够喜欢，你们的关注是我写作的动力，我会努力讲好每个故事！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o683eba0a0f471cb42f7fc191dfc32d57~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416047&x-signature=1Pq40P%2B1yonG1%2B2aNT8Fc6lFc6g%3D",
+          "url": "https://fanqienovel.com/page/7641427270824905753"
         },
         {
           "title": "我把前女友妈妈炼成了僵尸",
           "author": "最后一个湘西赶尸人",
           "reads": "1万",
           "intro": "一个从湘西走出来的少年，为了500万炼出一具僵尸，从此一发不可收拾！ 美艳女尸、子母双煞、灵尸夜行，炼尸成道...... 这是另一个不为人知的神秘世界！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6fc805ed5bfa6df93ceb6d2d1151b2ff~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329681&x-signature=yF9eDDmCiKxgRemISuTwVMDBQqc%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6fc805ed5bfa6df93ceb6d2d1151b2ff~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416047&x-signature=8Rmvy15DPHsyGPZmsIZHCWXXdK0%3D",
           "url": "https://fanqienovel.com/page/7707600747780656152"
         },
         {
@@ -419,15 +419,15 @@
           "author": "蜗牛睡眠",
           "reads": "1万",
           "intro": "【破案＋立功＋仕途晋升＋热血爽文】 林安报道的第一天，女友和富二代跑了。 他不急不恼，转身抓获A级通缉犯，一战成名！ 别人不敢碰的案子，他来查！ 别人不敢抓的人，他来抓！ 面对记者采访，他无奈摊手： “我真没想升那么快，只是破的案子多了点，抓的罪犯狠了点，立的功劳大了点。” “非要提拔我，我能怎么办？” 警校第一，破案第一，立功第一！ 我升得快点，怎么了？",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1725f57a02ed27d0fb540db954498c6c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329681&x-signature=Q7mwDal4aRq0P8FYqavNAzEYNXc%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1725f57a02ed27d0fb540db954498c6c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416047&x-signature=bySAbeFptwa6A8Q%2BG4IyAeRJSss%3D",
           "url": "https://fanqienovel.com/page/7677615702378810393"
         },
         {
           "title": "被女鬼附身后，我怎么愈发清秀",
           "author": "真帅真菌",
-          "reads": "9839",
+          "reads": "1万",
           "intro": "【变身（渐变）】【变百】【无系统】【社恐】【纯手搓】 在一次意外的“搭讪”后，苏禾被女鬼附身，她想要和自己融为一体。 由于自身的特殊性，女鬼的融合速度缓慢，但每一次使用能力都会被侵蚀得更深。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6f07c2277ce374ba070a99ec7aa26c13~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797329681&x-signature=PV0Qcz4gFW%2F8uyyj9YO290QRyj0%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6f07c2277ce374ba070a99ec7aa26c13~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797416047&x-signature=vmatydWjO5hUdM5BvRmWO3JJDIU%3D",
           "url": "https://fanqienovel.com/page/7646345629450374168"
         }
       ]
